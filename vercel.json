@@ -1,12 +1,12 @@
 {
   "version": 2,
   "functions": {
-    "*.php": { "runtime": "vercel-php@0.5.5" }
+    "api/*.php": { "runtime": "vercel-php@0.5.5" }
   },
   "routes": [
     {
       "src": "/",
-      "dest": "/index.php"
+      "dest": "/api/index.php"
     }
   ]
 }
